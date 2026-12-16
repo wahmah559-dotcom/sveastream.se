@@ -25,7 +25,7 @@ if (hamburger && mobileMenu) {
 const currentPage = window.location.pathname.split('/').pop() || 'index.html';
 document.querySelectorAll('.nav-links a, .mobile-menu a').forEach(link => {
   const href = (link.getAttribute('href') || '').split('/').pop() || 'index.html';
-  if (href === currentPage || (currentPage === '' && href === 'index.html')) {
+  if (!link.href.includes("wa.me") && href === currentPage || (currentPage === '' && href === 'index.html')) {
     link.classList.add('active');
   }
 });
@@ -131,26 +131,26 @@ if (filterBtns.length) {
 // Poster images are served locally from images/movies/ (converted to WebP).
 // TMDB is not used for images; only local assets are loaded here.
 const movieData = [
-  { title: 'Dune: Part Two',              genre: '4K',    poster: '/images/movies/dune-part-two.webp' },
-  { title: 'Oppenheimer',                 genre: '4K',    poster: '/images/movies/oppenheimer.webp' },
-  { title: 'The Batman',                  genre: '4K',    poster: '/images/movies/the-batman.webp' },
-  { title: 'Avatar: The Way of Water',    genre: '4K',    poster: '/images/movies/avatar-the-way-of-water.webp' },
-  { title: 'Top Gun: Maverick',           genre: '4K',    poster: '/images/movies/top-gun-maverick.webp' },
-  { title: 'John Wick 4',                 genre: 'HD',    poster: '/images/movies/john-wick-4.webp' },
-  { title: 'Barbie',                      genre: 'HD',    poster: '/images/movies/barbie.webp' },
-  { title: 'Spider-Man: No Way Home',     genre: '4K',    poster: '/images/movies/spider-man-no-way-home.webp' },
-  { title: 'Stranger Things',             genre: 'Series', poster: '/images/movies/stranger-things.webp' },
-  { title: 'Wednesday',                   genre: 'Series', poster: '/images/movies/wednesday.webp' },
-  { title: 'House of the Dragon',         genre: '4K',    poster: '/images/movies/house-of-the-dragon.webp' },
-  { title: 'The Last of Us',              genre: 'Series', poster: '/images/movies/the-last-of-us.webp' },
-  { title: 'Breaking Bad',                genre: 'Series', poster: '/images/movies/breaking-bad.webp' },
-  { title: 'Peaky Blinders',              genre: 'HD',    poster: '/images/movies/peaky-blinders.webp' },
-  { title: 'The Crown',                   genre: 'Series', poster: '/images/movies/the-crown.webp' },
-  { title: 'Succession',                  genre: 'Series', poster: '/images/movies/succession.webp' },
-  { title: 'The Bear',                    genre: 'Series', poster: '/images/movies/the-bear.webp' },
-  { title: 'Mission: Impossible',         genre: '4K',    poster: '/images/movies/mission-impossible.webp' },
-  { title: 'Fast X',                      genre: 'HD',    poster: '/images/movies/fast-x.webp' },
-  { title: 'Guardians of the Galaxy 3',   genre: '4K',    poster: '/images/movies/guardians-of-the-galaxy-3.webp' },
+  { title: 'Dune: Part Two',              genre: '4K',    poster: '../images/movies/dune-part-two.webp' },
+  { title: 'Oppenheimer',                 genre: '4K',    poster: '../images/movies/oppenheimer.webp' },
+  { title: 'The Batman',                  genre: '4K',    poster: '../images/movies/the-batman.webp' },
+  { title: 'Avatar: The Way of Water',    genre: '4K',    poster: '../images/movies/avatar-the-way-of-water.webp' },
+  { title: 'Top Gun: Maverick',           genre: '4K',    poster: '../images/movies/top-gun-maverick.webp' },
+  { title: 'John Wick 4',                 genre: 'HD',    poster: '../images/movies/john-wick-4.webp' },
+  { title: 'Barbie',                      genre: 'HD',    poster: '../images/movies/barbie.webp' },
+  { title: 'Spider-Man: No Way Home',     genre: '4K',    poster: '../images/movies/spider-man-no-way-home.webp' },
+  { title: 'Stranger Things',             genre: 'Series', poster: '../images/movies/stranger-things.webp' },
+  { title: 'Wednesday',                   genre: 'Series', poster: '../images/movies/wednesday.webp' },
+  { title: 'House of the Dragon',         genre: '4K',    poster: '../images/movies/house-of-the-dragon.webp' },
+  { title: 'The Last of Us',              genre: 'Series', poster: '../images/movies/the-last-of-us.webp' },
+  { title: 'Breaking Bad',                genre: 'Series', poster: '../images/movies/breaking-bad.webp' },
+  { title: 'Peaky Blinders',              genre: 'HD',    poster: '../images/movies/peaky-blinders.webp' },
+  { title: 'The Crown',                   genre: 'Series', poster: '../images/movies/the-crown.webp' },
+  { title: 'Succession',                  genre: 'Series', poster: '../images/movies/succession.webp' },
+  { title: 'The Bear',                    genre: 'Series', poster: '../images/movies/the-bear.webp' },
+  { title: 'Mission: Impossible',         genre: '4K',    poster: '../images/movies/mission-impossible.webp' },
+  { title: 'Fast X',                      genre: 'HD',    poster: '../images/movies/fast-x.webp' },
+  { title: 'Guardians of the Galaxy 3',   genre: '4K',    poster: '../images/movies/guardians-of-the-galaxy-3.webp' },
 ];
 
 function buildMovieCard(m) {
@@ -177,64 +177,38 @@ populateSlider('slider-row-1', movieData.slice(0, 12));
 populateSlider('slider-row-2', movieData.slice(8, 20));
 
 // ── Device-Based Pricing ─────────────────────────────────────────────────────────
-const pricingBasePrices  = { 1: 119, 3: 249, 6: 449, 12: 749 };
-const pricingMultipliers = { 1: 1.0, 2: 1.6, 3: 2.1, 4: 2.5 };
-const deviceNotes = {
-  1: '1 enhet – standardpris (×1,0)',
-  2: '2 enheter – prisfaktor ×1,6',
-  3: '3 enheter – prisfaktor ×2,1',
-  4: '4 enheter – pakkepris for valgt periode',
-};
-
-function updateDurationPrices(devices) {
-  const mult     = pricingMultipliers[devices];
-  const noteEl   = document.getElementById('device-note-text');
-  if (noteEl) noteEl.textContent = deviceNotes[devices];
-
-  document.querySelectorAll('.duration-card').forEach(card => {
-    const base   = parseFloat(card.dataset.base);
-    const months = parseInt(card.dataset.months);
-    const total  = devices === 4 && months === 12 ? 2000 : Math.round(base * mult);
-    const perMo  = (total / months).toFixed(2);
-    if (months === 12) {
-      const badge = card.querySelector('.dur-save-pill');
-      if (badge) badge.textContent = devices === 4 ? 'Mest for pengene – spar 44 %' : 'Mest for pengene – spar 48 %';
-    }
-
-    const amountEl  = card.querySelector('.dur-amount');
-    const monthlyEl = card.querySelector('.dur-monthly');
-    const btn       = card.querySelector('.subscribe-btn');
-    if (!amountEl) return;
-
-    // Number flip animation
-    amountEl.classList.add('price-flash');
-    setTimeout(() => {
-      amountEl.textContent = total;
-      if (monthlyEl) monthlyEl.textContent = perMo.replace('.', ',');
-      amountEl.classList.remove('price-flash');
-    }, 180);
-
-    // Update WhatsApp deep-link with plan details
-    if (btn) {
-      const label = card.dataset.months === '1' ? '1 måned' : card.dataset.months + ' måneder';
-      const deviceWord = devices === 1 ? 'enhet' : 'enheter';
-      const msg = `Hei! Jeg vil bestille ${label} for ${devices} ${deviceWord} til ${total} NOK. Takk!`;
-      btn.href = `https://wa.me/17867352904?text=${encodeURIComponent(msg)}`;
-    }
-  });
+function configurePrices(lang) {
+ const fi=lang==='fi'
+ const buttons=[...document.querySelectorAll('.device-btn')]
+ function select(n){
+   buttons.forEach(b=>{let on=Number(b.dataset.devices)===n;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on))})
+   const note=document.querySelector('#device-note-text')
+   const pending=fi&&n>1
+   const devices=fi?n+(n===1?' laite':' laitetta'):n+(n===1?' enhet':' enheter')
+   if(note)note.textContent=pending?'Hinta vahvistetaan erikseen. Pyydä tarjous WhatsAppissa.':fi?'Hinnat yhdelle laitteelle (EUR).':'Priser for '+devices+' (NOK).'
+   for(const card of document.querySelectorAll('.duration-card')){
+     const m=Number(card.dataset.months)
+     const sum=fi?(pending?null:{1:1050,3:2200,6:3950,12:6600}[m]):100*(n===4&&m===12?2000:Math.round(Number(card.dataset.base)*[0,1,1.6,2.1,2.5][n]))
+     const amount=c=>(c/100).toFixed(c%100?2:0).replace('.',',')
+     const period=fi?m+' kk':m+(m===1?' måned':' måneder')
+     const q=s=>card.querySelector(s)
+     q('.dur-amount').textContent=pending?'Kysy hinta':amount(sum)
+     q('.duration-price').classList.toggle('unconfirmed',pending)
+     q('.dur-currency').textContent=pending?'':fi?'€':'NOK'
+     q('.dur-per-month').textContent=pending?'Hinta vahvistettava':amount(Math.round(sum/m))+(fi?' € / kk':' NOK / md.')
+     const save=q('.dur-save-pill')
+     if(save){save.hidden=pending;save.style.display=pending?'none':'';if(!pending)save.textContent=fi?'Säästä '+Math.round(100*(1-sum/(1050*m)))+' %':'Spar '+Math.round(100*(1-sum/(100*Math.round(119*[0,1,1.6,2.1,2.5][n])*m)))+' %'}
+     const a=q('.subscribe-btn')
+     const msg=fi?(pending?'Hei! Voisinko saada tarjouksen? Tilausjakso: '+period+'. Laitteiden määrä: '+n+'.':'Hei! Haluaisin tilata SveaStreamin yhdelle laitteelle. Tilausjakso: '+period+'. Hinta: '+amount(sum)+' €.'):
+     'Hei! Jeg ønsker å bestille SveaStream for '+devices+' i '+period+' til '+amount(sum)+' NOK.'
+     a.href='https://wa.me/17867352904?text='+encodeURIComponent(msg)
+     a.innerHTML='<i class="fa-brands fa-whatsapp" aria-hidden="true"></i> '+(pending?'Pyydä tarjous':fi?'Tilaa WhatsAppissa':'Bestill via WhatsApp')
+   }
+ }
+ buttons.forEach(b=>b.addEventListener('click',()=>select(Number(b.dataset.devices))))
+ if(buttons.length)select(1)
 }
-
-const pricingDeviceBtns = document.querySelectorAll('.device-btn');
-if (pricingDeviceBtns.length) {
-  pricingDeviceBtns.forEach(btn => {
-    btn.addEventListener('click', () => {
-      pricingDeviceBtns.forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      updateDurationPrices(parseInt(btn.dataset.devices));
-    });
-  });
-  updateDurationPrices(1); // set initial WhatsApp links
-}
+configurePrices(document.documentElement.lang)
 
 // ── Loading Screen ───────────────────────────────────────────────────────────────
 // Shown only on the first page of a browser-tab session. On repeat navigations,
