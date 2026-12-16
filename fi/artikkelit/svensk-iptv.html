@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="fi"><head>
+<!-- Google tag (gtag.js) -->
+
+
+
+<meta charset="UTF-8">
+<script>!function(){var t=localStorage.getItem('svea_theme');if(t==='light')document.documentElement.setAttribute('data-theme','light');if(sessionStorage.getItem('svea_loaded'))document.documentElement.setAttribute('data-no-loader','');else sessionStorage.setItem('svea_loaded','1');}();</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Mikä IPTV on ja miten se toimii? | SveaStream</title>
+<meta name="description" content="Mikä on IPTV ja miten se eroaa Viaplaysta tai SVT Playsta? Selitämme ruotsalaisen television taustalla olevaa tekniikkaa internetin kautta, myymättä tiettyä palvelua.">
+<meta name="keywords" content="vad är iptv, hur fungerar iptv, iptv teknik förklarad, iptv vs streamingtjänst, svensk iptv förklarat">
+
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="SveaStream">
+<meta property="og:title" content="Mikä IPTV on ja miten se toimii? | SveaStream">
+<meta property="og:description" content="Mikä on IPTV ja miten se eroaa Viaplaysta tai SVT Playsta? Selitämme ruotsalaisen television taustalla olevaa tekniikkaa internetin kautta, myymättä tiettyä palvelua.">
+<meta property="og:url" content="https://sveastream.se/fi/artikkelit/svensk-iptv.html">
+<meta property="og:image" content="https://sveastream.se/images/blog/svensk-iptv.webp">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:locale" content="fi_FI">
+<meta property="article:published_time" content="2026-07-20">
+<meta property="article:modified_time" content="2026-08-05">
+<meta property="article:section" content="Guide">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mikä IPTV on ja miten se toimii? | SveaStream">
+<meta name="twitter:description" content="Mikä on IPTV ja miten se eroaa Viaplaysta tai SVT Playsta? Selitämme ruotsalaisen television taustalla olevaa tekniikkaa internetin kautta, myymättä tiettyä palvelua.">
+<meta name="twitter:image" content="https://sveastream.se/images/blog/svensk-iptv.webp">
+
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+<link rel="apple-touch-icon" href="../../favicon.svg">
+<link rel="preload" href="../../images/blog/svensk-iptv.webp" as="image" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="">
+
+<style>:root{--blue:#005EB8;--blue-dark:#004a93;--blue-light:#1a7fd4;--yellow:#FFCD00;--yellow-dark:#e6b800;--bg:#0d0d14;--bg-card:#13131f;--bg-section:#0f0f1c;--bg-nav:#0a0a12;--border:#1e1e30;--text:#e8e8f0;--text-muted:#7878a0;--text-dim:#b0b0c8;--font:'Poppins',sans-serif;--radius:10px;--radius-lg:16px;--shadow:0 4px 24px rgba(0,0,0,0.4);--shadow-blue:0 4px 24px rgba(0,94,184,0.3);--transition:0.25s ease;--nav-h:68px}*,::after,::before{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;font-size:16px}body{font-family:Poppins,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;min-height:100vh;overflow-x:hidden;padding-top:var(--nav-h)}a{color:inherit;text-decoration:none}img{max-width:100%;display:block}ul{list-style:none}button,input,select,textarea{font-family:inherit;font-size:inherit}.container{max-width:1200px;margin:0 auto;padding:0 24px}.section{padding:96px 0}.section-sm{padding:64px 0}.text-center{text-align:center}.text-muted{color:var(--text-muted)}.badge{display:inline-block;background:rgba(0,94,184,.18);color:var(--blue-light);border:1px solid rgba(0,94,184,.35);border-radius:100px;padding:4px 14px;font-size:.78rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;margin-bottom:16px}.section-header{margin-bottom:56px}.section-header h2{font-size:clamp(1.8rem, 4vw, 2.8rem);font-weight:700;line-height:1.2;margin-bottom:12px}.section-header p{color:var(--text-dim);font-size:1.05rem;max-width:560px}.section-header.text-center p{margin:0 auto}.highlight{color:var(--yellow)}.highlight-blue{color:var(--blue-light)}.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 28px;border-radius:var(--radius);font-weight:600;font-size:.95rem;cursor:pointer;border:none;transition:transform var(--transition),box-shadow var(--transition),background var(--transition)}.btn:active{transform:scale(.97)}.btn-primary{background:var(--blue);color:#fff}.btn-primary:hover{background:var(--blue-light);box-shadow:var(--shadow-blue);transform:translateY(-2px)}.btn-yellow{background:var(--yellow);color:#111}.btn-yellow:hover{background:var(--yellow-dark);box-shadow:0 4px 24px rgba(255,205,0,.3);transform:translateY(-2px)}.btn-outline{background:0 0;color:var(--text);border:1.5px solid var(--border)}.btn-outline:hover{border-color:var(--blue-light);color:var(--blue-light);transform:translateY(-2px)}.btn-ghost{background:0 0;color:var(--text-dim);padding:10px 18px}.btn-ghost:hover{color:var(--yellow)}.navbar{position:fixed;top:0;left:0;right:0;height:var(--nav-h);background:rgba(10,10,18,.88);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--border);z-index:999;transition:background var(--transition)}.nav-inner{display:flex;align-items:center;justify-content:space-between;height:100%}.nav-logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.25rem;color:var(--text)}.nav-logo .logo-icon{width:36px;height:36px;background:var(--blue);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1rem;color:#fff}.nav-logo span{color:var(--yellow)}.nav-links{display:flex;align-items:center;gap:6px}.nav-links a{color:var(--text-dim);font-size:.9rem;font-weight:500;padding:8px 14px;border-radius:8px;transition:color var(--transition),background var(--transition)}.nav-links a.active,.nav-links a:hover{color:var(--text);background:rgba(255,255,255,.06)}.nav-links a.active{color:var(--yellow)}.nav-cta{display:flex;align-items:center;gap:10px}.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:0 0;border:none;padding:6px}.hamburger span{display:block;width:24px;height:2px;background:var(--text);border-radius:2px;transition:transform .3s,opacity .3s}.hamburger.open span:first-child{transform:translateY(7px) rotate(45deg)}.hamburger.open span:nth-child(2){opacity:0}.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}.mobile-menu{display:none;position:fixed;top:var(--nav-h);left:0;right:0;background:var(--bg-nav);border-bottom:1px solid var(--border);padding:16px 24px 24px;z-index:998;flex-direction:column;gap:4px}.mobile-menu.open{display:flex}.mobile-menu a{color:var(--text-dim);font-weight:500;padding:12px 16px;border-radius:8px;transition:color var(--transition),background var(--transition)}.mobile-menu a.active,.mobile-menu a:hover{color:var(--yellow);background:rgba(255,255,255,.05)}.mobile-menu .btn{margin-top:8px;width:100%;justify-content:center}#loading-screen{position:fixed;inset:0;z-index:10000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;background:var(--bg);opacity:1;transition:opacity .3s}[data-no-loader] #loading-screen{display:none}#loading-screen.hidden{opacity:0;pointer-events:none}.loading-logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.4rem;color:var(--text)}.loading-logo .logo-icon{width:44px;height:44px;background:var(--blue);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.15rem;color:#fff}.loading-bar-wrap{width:160px;height:4px;border-radius:4px;background:var(--border);overflow:hidden}.loading-bar{width:40%;height:100%;border-radius:4px;background:linear-gradient(90deg,var(--blue),var(--blue-light));animation:1s ease-in-out infinite loadingBarMove}@keyframes loadingBarMove{0%{transform:translateX(-120%)}50%{transform:translateX(60%)}100%{transform:translateX(280%)}}.btn-theme-toggle{background:rgba(255,255,255,.06);border:1px solid var(--border);color:var(--text);width:40px;height:40px;border-radius:50%;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:.95rem;transition:background var(--transition),border-color var(--transition),color var(--transition),transform var(--transition);padding:0;flex-shrink:0}.btn-theme-toggle:hover{background:var(--blue);border-color:var(--blue);color:#fff;transform:rotate(15deg)}.theme-icon-light{display:none}.theme-icon-dark,[data-theme=light] .theme-icon-light{display:inline-block}[data-theme=light] .theme-icon-dark{display:none}[data-theme=light]{--blue:#005EB8;--blue-dark:#004a93;--blue-light:#1a7fd4;--yellow:#e6b800;--yellow-dark:#cc9f00;--bg:#f7f8fb;--bg-card:#ffffff;--bg-section:#eef1f6;--bg-nav:#ffffff;--border:#e0e4ec;--text:#1a1a2e;--text-muted:#6b7280;--text-dim:#4a4a5e;--shadow:0 4px 24px rgba(0,0,0,0.08);--shadow-blue:0 4px 24px rgba(0,94,184,0.15)}[data-theme=light] body{background:var(--bg);color:var(--text)}[data-theme=light] .navbar{background:rgba(255,255,255,.92);border-bottom:1px solid var(--border);box-shadow:0 1px 8px rgba(0,0,0,.04)}[data-theme=light] .nav-links a{color:var(--text-dim)}[data-theme=light] .nav-links a.active,[data-theme=light] .nav-links a:hover{background:rgba(0,94,184,.08);color:var(--blue)}[data-theme=light] .logo-stream,[data-theme=light] .nav-logo{color:var(--text)}[data-theme=light] .hamburger span{background:var(--text)}[data-theme=light] .mobile-menu{background:#fff;border-bottom:1px solid var(--border)}[data-theme=light] .mobile-menu a{color:var(--text-dim)}[data-theme=light] .btn-outline{color:var(--text);border-color:var(--border)}[data-theme=light] .btn-ghost{color:var(--text-dim)}[data-theme=light] .btn-theme-toggle{background:rgba(0,0,0,.04);border-color:var(--border);color:var(--text)}[data-theme=light] .btn-theme-toggle:hover{background:var(--blue);color:#fff}</style>
+
+<link rel="preload" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;display=swap"></noscript>
+<link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
+<link rel="stylesheet" href="../../css/style.min.css">
+
+<style>
+.article-breadcrumb{font-size:.85rem;color:var(--text-muted);margin:10px 0 0}
+.article-breadcrumb a{color:var(--text-muted)}
+.article-breadcrumb a:hover{color:var(--yellow)}
+.article-breadcrumb-sep{opacity:.5}
+.article-breadcrumb-current{color:var(--text)}
+.kiptv-inline-img{width:100%;height:auto;border-radius:var(--radius-lg);border:1px solid var(--border);margin:28px 0;display:block}
+.kiptv-table-wrap{overflow-x:auto;margin:24px 0 32px;border-radius:var(--radius-lg);border:1px solid var(--border)}
+.kiptv-table{width:100%;border-collapse:collapse;background:var(--bg-card);min-width:520px}
+.kiptv-table th,.kiptv-table td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--border);font-size:.92rem;color:var(--text-dim)}
+.kiptv-table thead th{background:rgba(0,94,184,.14);color:var(--blue-light);font-weight:700;text-transform:uppercase;font-size:.74rem;letter-spacing:.05em}
+.kiptv-table tbody tr:last-child td{border-bottom:none}
+.kiptv-table td strong{color:var(--text)}
+.kiptv-yes{color:#3ddc84;font-weight:600}
+.kiptv-no{color:#ff8a8a;font-weight:600}
+.kiptv-tip{display:flex;gap:14px;align-items:flex-start;background:rgba(255,205,0,.08);border:1px solid rgba(255,205,0,.3);border-radius:var(--radius-lg);padding:18px 20px;margin:28px 0}
+.kiptv-tip i{color:var(--yellow);font-size:1.25rem;margin-top:2px;flex-shrink:0}
+.kiptv-tip strong{color:var(--yellow)}
+.kiptv-trust{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 8px}
+.kiptv-trust span{display:inline-flex;align-items:center;gap:8px;background:var(--bg-card);border:1px solid var(--border);border-radius:100px;padding:9px 18px;font-size:.85rem;font-weight:600;color:var(--text-dim)}
+.kiptv-trust i{color:var(--blue-light)}
+.kiptv-toc{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:22px 26px;margin:8px 0 36px}
+.kiptv-toc h2{font-size:1.05rem!important;margin-bottom:12px!important}
+.kiptv-toc ol{list-style:decimal;padding-left:20px;display:grid;gap:6px;font-size:.92rem;color:var(--text-dim)}
+.kiptv-toc a:hover{color:var(--yellow)}
+@media (max-width:640px){.kiptv-toc ol{grid-template-columns:1fr}}
+@media (min-width:641px){.kiptv-toc ol{grid-template-columns:1fr 1fr}}
+</style>
+
+
+
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Mikä IPTV on ja miten se toimii?","headline":"Mikä IPTV on ja miten se toimii?","url":"https://sveastream.se/fi/artikkelit/svensk-iptv.html","inLanguage":"fi-FI","publisher":{"@type":"Organization","name":"SveaStream","url":"https://sveastream.se/"}}</script><link rel="canonical" href="https://sveastream.se/fi/artikkelit/svensk-iptv.html"><link rel="alternate" hreflang="sv-SE" href="https://sveastream.se/articles/svensk-iptv.html"><link rel="alternate" hreflang="nb-NO" href="https://sveastream.se/no/artikler/svensk-iptv.html"><link rel="alternate" hreflang="fi-FI" href="https://sveastream.se/fi/artikkelit/svensk-iptv.html"><link rel="alternate" hreflang="x-default" href="https://sveastream.se/articles/svensk-iptv.html"><link rel="stylesheet" href="../../css/language-switcher.css"><link rel="stylesheet" href="../../css/nordic.css?v=nordic-175"><script defer="" src="../../js/language-switcher.js"></script></head>
+<body data-cookie-page="../evasteet.html">
+
+<nav class="navbar">
+  <div class="container nav-inner">
+    <a href="../" class="nav-logo">
+      <div class="logo-icon"><i class="fa-solid fa-play"></i></div>
+      <span class="logo-svea">Svea</span><span class="logo-stream">Stream</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="../">Etusivu</a></li>
+      <li><a href="../kanavat.html">Kanavat</a></li>
+      <li><a href="../hinnat.html">Hinnat</a></li>
+      <li><a href="../blogi.html" class="active">Blogi</a></li>
+      <li><a href="../maksuton-kokeilu.html">Kokeile maksutta</a></li>
+      <li><a href="../yhteys.html">Yhteys</a></li>
+    </ul>
+    <div class="nav-cta"><details class="language-switcher"><summary class="language-switcher-toggle" aria-label="Valitse kieli: Suomi" aria-expanded="false" aria-controls="language-options"><span class="language-flag language-flag-fi" aria-hidden="true">🇫🇮</span> FI<span class="language-switcher-chevron" aria-hidden="true"></span></summary><nav class="language-switcher-menu" id="language-options" aria-label="Valitse kieli"><a href="../../articles/svensk-iptv.html" lang="sv" hreflang="sv-SE"><span class="language-flag language-flag-sv" aria-hidden="true">🇸🇪</span> Svenska</a><a href="../../no/artikler/svensk-iptv.html" lang="nb" hreflang="nb-NO"><span class="language-flag language-flag-no" aria-hidden="true">🇳🇴</span> Norsk bokmål</a><a href="svensk-iptv.html" lang="fi" hreflang="fi-FI" aria-current="page"><span class="language-flag language-flag-fi" aria-hidden="true">🇫🇮</span> Suomi</a></nav></details>
+      <a href="../hinnat.html" class="btn btn-primary">Aloita</a>
+      <button class="btn-theme-toggle" aria-label="Vaihda kirkkaaseen tilaan"><i class="fa-solid fa-sun theme-icon-dark" aria-hidden="true"></i><i class="fa-solid fa-moon theme-icon-light" aria-hidden="true"></i></button>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Valikko"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <a href="../">Etusivu</a>
+  <a href="../kanavat.html">Kanavat</a>
+  <a href="../hinnat.html">Hinnat</a>
+  <a href="../blogi.html">Blogi</a>
+  <a href="../maksuton-kokeilu.html">Kokeile maksutta</a>
+  <a href="../yhteys.html">Yhteys</a>
+  <a href="../hinnat.html" class="btn btn-primary">Kokeile maksutta</a>
+</div>
+
+<section class="page-hero-sm">
+  <div class="container">
+    <a href="../blogi.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Takaisin blogiin</a>
+    <nav class="article-breadcrumb" aria-label="korppujauhoja">
+      <a href="../">Etusivu</a>
+      <span class="article-breadcrumb-sep">/</span>
+      <a href="../blogi.html">Blogi</a>
+      <span class="article-breadcrumb-sep">/</span>
+      <span class="article-breadcrumb-current">Mikä IPTV oikeastaan on?</span>
+    </nav>
+    <div class="badge fade-up"><i class="fa-solid fa-circle-info"></i> Selitetty</div>
+    <!-- Placeholder hero image — replace with a final production photo before publishing -->
+    <div class="article-hero-image" style="background-image: url('../../images/blog/svensk-iptv.webp');"></div>
+    <h1 class="fade-up">Mikä IPTV on ja miten <span class="highlight">se toimii?</span></h1>
+  </div>
+</section>
+
+<main>
+  <div class="article-content">
+    <div class="article-meta">
+      <span><i class="fa-regular fa-calendar"></i> 20 heinäkuuta 2026</span>
+      <span><i class="fa-regular fa-clock"></i> Lukuaika 13 min</span>
+      <span><i class="fa-solid fa-tag"></i> Opas</span>
+    </div>
+
+    <p><strong>IPTV</strong> on käsite, johon yhä useammat törmäävät, mutta harva osaa selittää, mitä se tarkoittaa teknisesti tai miten se eroaa palveluista, kuten SVT Play tai Viaplay. Tämä artikkeli ei ole tietyn palvelun myyntiopas, vaan itsenäinen selitys ruotsalaisen IPTV:n taustalla olevasta tekniikasta: mitä todellisuudessa tapahtuu, kun "suorat kanavaa", miksi valikoima on niin paljon laajempi kuin yhdellä suoratoistopalvelulla ja mitkä tekijät määräävät, onko kokemus hyvä vai huono - riippumatta siitä, minkä palveluntarjoajan valitset myöhemmin.</p>
+    <p>Tavoitteena on, että ymmärrät tekniikan lukemisen jälkeen tarpeeksi hyvin, jotta voit itse arvioida, mikä palveluntarjoaja, mikä tilaus ja mikä laite sopii sinulle - sen sijaan, että luottaisit vain palveluntarjoajan omiin väitteisiin. Jos haluat suoraan konkreettisiin vertailuihin, osto-oppaisiin tai asennusvaiheisiin, linkitämme näihin perusteellisiin artikkeleihin alempana.</p>
+
+    <div class="kiptv-trust">
+      <span><i class="fa-solid fa-circle-info"></i> Riippumaton tekninen selitys</span>
+      <span><i class="fa-solid fa-tower-broadcast"></i> Ei tuotepuhetta</span>
+      <span><i class="fa-solid fa-book"></i> Linkit tarkempiin tietoihin</span>
+    </div>
+
+    <div class="kiptv-toc">
+      <h2>Oppaan sisältö</h2>
+      <ol>
+        <li><a href="#vad-ar-iptv">Mikä on IPTV?</a></li>
+        <li><a href="#varfor">Miksi ruotsalaiset käyttäjät valitsevat IPTV:n?</a></li>
+        <li><a href="#kanaler">ruotsalaiset kanavat ja sisältö</a></li>
+        <li><a href="#sport">Urheilu</a></li>
+        <li><a href="#filmer-serier">Elokuvat ja sarjat</a></li>
+        <li><a href="#4k">4K suoratoisto</a></li>
+        <li><a href="#enheter">Yhteensopivat laitteet</a></li>
+        <li><a href="#fordjupning">Uppoudu pidemmälle</a></li>
+        <li><a href="#faq">Usein kysyttyä</a></li>
+      </ol>
+    </div>
+
+    <h2 id="vad-ar-iptv">Mikä on IPTV?</h2>
+    <p>Kirjeen kirjain tarkoittaa <strong>IPTV</strong> sanoista "Internet Protocol Television" – televisiota, joka toimitetaan samojen datapakettien kautta kuin kaikki muu Internetissä sen sijaan, että ne käyttävät maanpäällisten verkkojen tai perinteisen kaapelitelevision takana olevan fyysisen kaapeliinfrastruktuurin käyttämiä radiotaajuuksia. Käytännössä tämä tarkoittaa sitä, että IPTV-palveluntarjoaja vastaanottaa TV-signaalit lähetystoiminnan harjoittajilta, koodaa ne uudelleen videomuotoihin, kuten H.264 tai H.265, ja välittää ne laitteellesi omien palvelimiensa kautta – pitkälti samalla tavalla kuin YouTube- tai Netflix-video saavuttaa näytön, mutta reaaliajassa live-kanaville.</p>
+    <p>Kaksi teknistä termiä kannattaa tietää, jos haluat ymmärtää, miksi laatu vaihtelee niin paljon palveluntarjoajien välillä: <strong>bitrate</strong> (kuinka paljon dataa lähetetään sekunnissa, mikä määrittää kuvan terävyyden) ja <strong>puskurointi</strong> (tauko, joka syntyy, kun laitteesi ei ehdi vastaanottamaan tietoja tarpeeksi nopeasti). Palveluntarjoaja, jolla on alimitoitettu palvelimia, voi teoriassa tarjota samat kanavat kuin hyvin investoinut kilpailija, mutta pärjää käytännössä huomattavasti huonommin, koska palvelimen kapasiteetti ei riitä, kun monta katsojaa streamaa samanaikaisesti - esimerkiksi suuren jalkapallo-ottelun aikana.</p>
+    <p>Ero IPTV:n ja yksittäisen suoratoistopalvelun, kuten SVT Playn tai Viaplayn, välillä on pikemminkin laajuus kuin taustalla oleva tekniikka – molemmat perustuvat pohjimmiltaan samanlaiseen Internet-toimitukseen. Siellä missä SVT Play tarjoaa pääsyn vain SVT:n omaan sisältöön ja Viaplay omaan valikoimaansa, täydellinen IPTV-palvelu yhdistää tuhansia kanavia Ruotsista, Pohjoismaista ja muualta maailmasta – yhdessä suuren VOD-kirjaston kanssa – samaan sovellukseen ja samaan tilaukseen.</p>
+    <p>Käytännön näkökulmasta katsottuna ei ole erillistä laitteistoa asennettavaksi tai tilattavaksi kaapeloitavaksi – vain internetyhteys, näyttö, joka voi suorittaa sovelluksen, ja tilaus jollakin markkinoilla olevista monista palveluntarjoajista.</p>
+
+    <div class="kiptv-tip">
+      <i class="fa-solid fa-lightbulb"></i>
+      <div><strong>Pikaisia ​​faktoja:</strong> Joten "IPTV" kuvaa toimitustapaa, ei yksittäistä tuotemerkkiä tai palvelua – aivan kuten "suoratoisto" itsessään ei kerro mitään tietystä käyttämästäsi sovelluksesta. Tästä syystä laatu voi vaihdella niin dramaattisesti eri toimittajien välillä, vaikka ne tekevät teknisesti "samaa asiaa".</div>
+    </div>
+
+    <h2 id="varfor">Miksi ruotsalaiset käyttäjät valitsevat IPTV:n?</h2>
+    <p>Puhtaasti teknisestä näkökulmasta katsottuna sen suosio selittyy suurelta osin sillä, että lisäkanavan IP:n kautta jakelukustannukset ovat mitättömät verrattuna kaapeliverkon laajentamiseen tai lisäsatelliittikapasiteetin ostamiseen – juuri siksi IPTV-palveluntarjoajat voivat tarjota tuhansia kanavia hintaan, joka olisi täysin epärealistinen kaapelitelevisio-operaattorille, jolla on sama tarjonta.</p>
+    <p>Toinen suuri käyttäjäryhmä ovat noin 700 000 ruotsalaista, jotka eri arvioiden mukaan asuvat ulkomailla, sekä ne miljoonat, jotka matkustavat tai työmatkalla ulkomaille vuosittain. Näille ryhmille kyse on harvoin vain viihteestä – ruotsalaisten uutisten ja yhteiskunnallisen keskustelun seuraaminen reaaliajassa on monille tapa säilyttää Ruotsiin kuulumisen tunne riippumatta siitä, kuinka kauan he ovat asuneet ulkomailla.</p>
+    <p>Tälle ryhmälle IPTV on usein ainoa käytännöllinen tapa jatkaa SVT:n uutislähetysten, Melodifestivalenin, Allsvenskanin ja muiden ruotsalaisten kulttuurikohteiden seuraamista riippumatta siitä, missä päin maailmaa ne ovat. Lue lisää <a href="swedish-iptv-expats.html">ruotsalaisten oppaasta ulkomailla</a> tai <a href="iptv-husvagn-camping-sverige.html">IPTV-oppaasta asuntovaunuissa ja telttailussa</a> Ruotsin ja Euroopan sisällä matkustaville.</p>
+    <p>Lopulta teknologinen kynnys on käytännössä kadonnut. Kun tekniikan varhaiset versiot vaativat soitinohjelmien manuaalista konfigurointia, nykyään sovellus hoitaa koko asennusprosessin suurelta osin automaattisesti sen jälkeen, kun olet syöttänyt vain kirjautumistietosi – sovelluksen tekijöiden tietoinen suunnitteluvalinta, jotta tekniikka olisi saatavilla myös niille, jotka eivät ole koskaan aiemmin luoneet suoratoistopalvelua.</p>
+    <p>Kustannuskuva on yleisin syy siihen, miksi kotitaloudet etsivät aktiivisesti vaihtoehtoja olemassa oleville tv-sopimuksille. Perinteinen kaapelipaketti, jossa on urheilu- ja elokuvakanavia, tulee usein vuoden aikana yhdeksi kalliimmista kiinteistä kuluista kotitalouden budjetissa, mikä on juuri sellainen toistuva kustannus, joka saa kuluttajat pohtimaan, saako samaa sisältöä muualta halvemmalla.</p>
+
+    <h2 id="kanaler">Ruotsin kanavat ja sisältö</h2>
+    <p>Täydellisen ruotsalaisen IPTV-palvelun tulee kattaa kaikki suuret ruotsalaiset kanavat sekä laaja valikoima pohjoismaisia ​​ja kansainvälisiä vaihtoehtoja. Yleinen väärinkäsitys on se, että IPTV-palvelut keskittyvät pelkästään kansainväliseen sisältöön ja pitävät ruotsalaisia ​​kanavia pienenä lisäosana – hyvin laaditulla palvelulla pitäisi olla päinvastoin, ruotsalaiset ja pohjoismaiset kanavat ovat tarjonnan ilmeinen ydin eikä jälkikäteen. Alla on yleiskatsaus kanavaluokkiin, jotka tulisi sisällyttää jokaiseen vakavaan ruotsalaiseen IPTV-tilaukseen:</p>
+    <div class="features-v2-grid">
+      <div class="feature-card-v2">
+        <div class="fv2-icon"><i class="fa-solid fa-flag"></i></div>
+        <h3>Ruotsin peruskanavat</h3>
+        <p>SVT1, SVT2, SVT24, TV4, Kanal 5, TV3, Kanal 9 ja Kanal 11 sekä alueelliset SVT-kanavat.</p>
+      </div>
+      <div class="feature-card-v2">
+        <div class="fv2-icon"><i class="fa-solid fa-globe"></i></div>
+        <h3>pohjoismaiset kanavat</h3>
+        <p>NRK, DR ja Yle sekä suositut norjalaiset, tanskalaiset ja suomalaiset kanavat.</p>
+      </div>
+      <div class="feature-card-v2">
+        <div class="fv2-icon"><i class="fa-solid fa-newspaper"></i></div>
+        <h3>Kansainvälisiä uutisia</h3>
+        <p>BBC World News, CNN International, Euronews ja muut maailmanlaajuiset uutiskanavat.</p>
+      </div>
+      <div class="feature-card-v2">
+        <div class="fv2-icon"><i class="fa-solid fa-child"></i></div>
+        <h3>Lasten kanavat</h3>
+        <p>SVT Barn, Barnkanalen ja kansainvälisiä suosikkeja perheen nuoremmille.</p>
+      </div>
+    </div>
+
+    <h2 id="sport">Urheilu</h2>
+    <p>Teknisesti ottaen urheilu on sisältö, joka asettaa ehdottoman korkeimmat vaatimukset infrastruktuurille, sillä tuhannet katsojat ovat yhtä aikaa yhteydessä toisiinsa rajoitetun ajan – toisin kuin elokuva, joka kuluu päivien tai viikkojen aikana. Siksi urheilusuoratoisto paljastaa usein eron hyvin panostetun ja vain paperilla hyvältä näyttävän palveluntarjoajan välillä: kanavavalikoima saattaa näyttää samalta tuotekuvauksessa, mutta toimia käytännössä täysin eri tavalla, kun ratkaiseva ottelu lähetetään suorana.</p>
+    <p>Lue lisää <a href="watch-allsvenskan-iptv.html">oppaastamme Allsvenskanin livenä katsomiseen</a> tai <a href="watch-world-cup-sweden.html">jalkapallon MM-kisojen suoratoistoon 4K</a>-muodossa. Jos asut ulkomailla ja haluat jatkaa ruotsalaisen urheilun seuraamista, IPTV on usein ainoa käytännöllinen vaihtoehto, koska perinteiset lähetysoikeudet ovat harvoin voimassa Ruotsin rajojen ulkopuolella.</p>
+
+    <div class="kiptv-inline-img" style="background-image:url('../../images/blog/svensk-iptv-content.webp');background-size:cover;background-position:center;height:340px;border-radius:var(--radius-lg);"></div>
+
+    <h2 id="filmer-serier">Elokuvat ja sarjat</h2>
+    <p>Live-kanavien ohella mukana on yleensä VOD (video on-demand) -kirjasto – elokuvat ja sarjat, jotka valitset ja aloitat itse sen sijaan, että odotat lähetysaikataulua. Catch-up-ominaisuus kuuluu teknisesti samaan luokkaan: sen avulla voit aloittaa uudelleen lineaarisesti jo lähetetyn ohjelman, mikä hämärtää tehokkaasti eron "television, josta jäit huomaamatta" ja "television, jonka päätät katsoa" välillä.</p>
+    <p>Hyvän VOD-kirjaston tulisi korvata suoran lähetyksen väliin jääneitä hetkiä sen sijaan, että se olisi erillinen toissijainen ominaisuus. Monet kotitaloudet käyttävät nykyään IPTV:tä ainoana TV-ratkaisuna – ei vain muiden palvelujen täydennyksenä – mikä asettaa korkeampia vaatimuksia sekä lineaariselle tarjonnalle että VOD-kirjastolle, joka ylläpitää korkeaa laatua samanaikaisesti.</p>
+
+    <h2 id="4k">4K suoratoisto</h2>
+    <p>Puhtaasti teknisestä näkökulmasta katsottuna 4K vaatii yksinkertaisesti korkeampaa bittinopeutta kuin HD – noin neljä kertaa enemmän pikseleitä täytyy lähettää sekunnissa. Se asettaa korkeammat vaatimukset sekä palveluntarjoajan palvelinkapasiteetille että omalle internetyhteytellesi, noin 25 Mbit/s vakaalla 4K:lla verrattuna murto-osaan HD:n vastaavasta.</p>
+    <p>Ruotsi on täällä teknisesti hyvässä asemassa maan laajan kuitukäytön ansiosta, mikä tarkoittaa, että useimpien ruotsalaisten kotitalouksien pullonkaula on palveluntarjoajan infrastruktuuri eikä heidän oma laajakaistan nopeus – hyvä argumentti palveluntarjoajan palvelimen laadun priorisoimiseksi markkinointikanavien määrän sijaan vaihtoehtoja vertailtaessa.</p>
+
+    <h2 id="enheter">Yhteensopivat laitteet</h2>
+    <p>Koska IPTV on pohjimmiltaan vain sovellus, joka toistaa videovirtaa, tekniikka toimii periaatteessa kaikissa laitteissa, jotka voivat suorittaa sovelluksen ja muodostaa yhteyden Internetiin – tämä on juuri toimituspiste IP:n kautta eikä erillisen laitteiston, kuten satelliittiantennin, kautta:</p>
+    <div class="features-v2-grid">
+      <div class="feature-card-v2">
+        <div class="fv2-icon"><i class="fa-solid fa-tv"></i></div>
+        <h3>Smart TV</h3>
+        <p>Sisäänrakennetut TV-sovellukset toimivat hyvin. Vaiheittaiset ohjeet malleille <a href="install-iptv-samsung-tv.html">Samsung</a> ja <a href="install-iptv-lg-tv.html">LG</a>.</p>
+      </div>
+      <div class="feature-card-v2">
+        <div class="fv2-icon"><i class="fa-solid fa-fire"></i></div>
+        <h3>Amazon Fire Stick</h3>
+        <p>Halpa HDMI-sovitin riittää – <a href="install-iptv-firestick.html">ja asennat Fire Stickiin</a>.</p>
+      </div>
+      <div class="feature-card-v2">
+        <div class="fv2-icon"><i class="fa-brands fa-android"></i></div>
+        <h3>Android TV &amp; Box</h3>
+        <p>Suurin joustavuus sovellusten valinnassa – <a href="install-iptv-android-tv.html">asennusvaiheet</a> ja <a href="best-devices-iptv.html">kumpaa laatikkoa suosittelemme</a>.</p>
+      </div>
+      <div class="feature-card-v2">
+        <div class="fv2-icon"><i class="fa-brands fa-apple"></i></div>
+        <h3>Apple TV</h3>
+        <p>Paras integraatio Applen kotitalouksille – <a href="install-iptv-apple-tv.html">täydellinen asennusohje</a>.</p>
+      </div>
+    </div>
+
+    <h2 id="fordjupning">Uppoudu pidemmälle</h2>
+    <p>Tässä artikkelissa keskitytään tietoisesti IPTV:n taustalla olevaan tekniikkaan ja periaatteisiin sen sijaan, että käydään läpi asennusta tai hinnoittelua yksityiskohtaisesti – se ansaitsee omat, syvällisemmät oppaansa. Jos haluat aloittaa käytännössä, katso asennusoppaamme <a href="install-iptv-firestick.html">Fire Stick</a>, <a href="install-iptv-samsung-tv.html">Samsungin Smart TV</a> ja <a href="install-iptv-apple-tv.html">Apple TV</a>. Jos haluat tietää, mitä se todellisuudessa maksaa, lue <a href="iptv-abonnemang-sverige.html">oppaamme IPTV-tilauksista Ruotsissa</a>, <a href="billig-iptv-sverige.html">edullisen IPTV:n opas</a> tai <a href="premium-iptv-sverige.html">premiumvaihtoehtojen opas</a>. Jos et ole varma, onko se laillista, lue <a href="iptv-lagligt-sverige-2026.html">oppaamme IPTV:stä ja Ruotsin lainsäädännöstä</a>. Jos haluat verrata IPTV:tä suoraan perinteiseen televisioon, katso <a href="nordic-iptv-vs-cable.html">vertailu pohjoismaisen IPTV:n ja kaapelitelevision välillä</a>. Etsitkö konkreettista palveluntarjoajien luokitusta, lue <a href="basta-iptv-sverige-2026.html">sijoitusmme Ruotsin parhaista IPTV:stä</a> ja olet valmis tekemään päätöksensä kokonaan? Katso <a href="kop-iptv-sverige-2026.html">täydellinen ostooppaamme IPTV:lle Ruotsissa</a>.</p>
+
+    <div class="article-cta">
+      <h3>Koe ruotsalainen IPTV SveaStream-palvelun avulla</h3>
+      <p>Yli 50 000 kanavaa, yli 80 000 elokuvaa ja sarjaa, 4K-suoratoisto ja ruotsalainen tuki ympäri vuorokauden – missä päin maailmaa tahansa. Kokeile ilmaiseksi 24 tuntia.</p>
+      <div class="article-cta-actions">
+        <a href="../hinnat.html" class="btn btn-primary"><i class="fa-solid fa-tag"></i> Katso hinnat ja paketit</a>
+        <a href="https://wa.me/17867352904?text=Hei!%20Haluaisin%20kokeilla%20SveaStream-palvelua%20maksutta%2024%20tuntia.%20Laitteeni%20on%3A%20%E2%80%A6" class="btn btn-ghost" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Kokeile maksutta 24 tuntia</a>
+      </div>
+    </div>
+
+    <h2 id="faq">Usein kysyttyjä kysymyksiä ruotsalaisesta IPTV:stä</h2>
+
+    <div class="faq-item"><h3><i class="fa-solid fa-circle-question"></i> Mitä eroa on SveaStream.se:n ja SveaStream.comin välillä?</h3><p>SveaStream.se on itsenäinen ruotsalainen palvelu, jolla ei ole yhteyttä SveaStream.com-sivustoon tai mihinkään muuhun samannimiseen verkkosivustoon. Olemme vastuussa vain tämän verkkosivuston ja WhatsAppimme kautta tilatuista palveluista.</p></div>
+    <div class="faq-item"><h3><i class="fa-solid fa-circle-question"></i> Mikä on ruotsalainen IPTV?</h3><p>Ruotsin IPTV on palvelu, joka toimittaa ruotsalaisia ​​ja pohjoismaisia ​​tv-kanavia sekä elokuvia ja sarjoja tavallisen internetyhteyden kautta. Tämä tarkoittaa, että voit katsoa Ruotsin televisiota melkein miltä tahansa näytöltä, missä päin maailmaa tahansa.</p></div>
+    <div class="faq-item"><h3><i class="fa-solid fa-circle-question"></i> Voinko katsoa ruotsalaista IPTV:tä ulkomailla?</h3><p>Kyllä, se on yksi IPTV:n suurimmista eduista. Niin kauan kuin sinulla on vakaa Internet-yhteys, palvelu toimii kaikkialla maailmassa.</p></div>
+    <div class="faq-item"><h3><i class="fa-solid fa-circle-question"></i> Mitkä ruotsalaiset kanavat sisältyvät tyypilliseen IPTV-palveluun?</h3><p>Mukana ovat normaalisti SVT1, SVT2, SVT24, TV4, Kanal 5, TV3, Kanal 9 ja Kanal 11 sekä alueelliset SVT-kanavat ja pohjoismaiset kanavat.</p></div>
+    <div class="faq-item"><h3><i class="fa-solid fa-circle-question"></i> Onko ruotsalainen IPTV laillista?</h3><p>Laillisuus määräytyy sen mukaan, omistaako palveluntarjoaja todella oikeudet jakamaansa sisältöön – vastuu kuuluu palveluntarjoajalle, ei sinulle katsojana. Katso kattava kuva IPTV:stä ja Ruotsin lainsäädännöstä.</p></div>
+    <div class="faq-item"><h3><i class="fa-solid fa-circle-question"></i> Kuinka paljon ruotsalainen IPTV maksaa?</h3><p>Hinta vaihtelee palveluntarjoajan ja liittymän pituuden välillä, mutta yleisesti ottaen se on huomattavasti halvempi kuin perinteinen kaapeli-tv-paketti. Katso erityisiä hintaesimerkkejä oppaastamme IPTV-liittymistä Ruotsissa.</p></div>
+    <div class="faq-item"><h3><i class="fa-solid fa-circle-question"></i> Mitä laitteita tarvitsen ruotsalaiseen IPTV:hen?</h3><p>Erikoislaitteita ei tarvita – olemassa oleva reititin ja näyttö, joka pystyy suorittamaan sovelluksen, riittävät, olipa kyseessä Smart TV, matkapuhelin, tietokone tai ulkoinen suoratoistolaatikko.</p></div>
+    <div class="faq-item"><h3><i class="fa-solid fa-circle-question"></i> Toimiiko ruotsalainen IPTV 4K-television kanssa?</h3><p>Kyllä, hyvämaineiset palveluntarjoajat tarjoavat kasvavan valikoiman 4K-kanavia. Vakaaseen 4K-suoratoistoon suositellaan vähintään 25 Mbit/s.</p></div>
+    <div class="faq-item"><h3><i class="fa-solid fa-circle-question"></i> Voinko katsella ruotsalaista urheilua IPTV:n kautta?</h3><p>Kyllä, täydellinen palvelu sisältää Allsvenskan-, Hockeyallsvenskan- ja suuret kansainväliset turnaukset.</p></div>
+    <div class="faq-item"><h3><i class="fa-solid fa-circle-question"></i> Voinko testata ruotsalaista IPTV:tä ennen ostamista?</h3><p>Useimmat hyvämaineiset palveluntarjoajat antavat sinun tarkistaa kanavavalikoiman ja kuvanlaadun lyhyen kokeilujakson ajan ennen sitoutumista – hyvä tapa välttää epämiellyttävät yllätykset oston jälkeen.</p></div>
+    <div class="faq-item"><h3><i class="fa-solid fa-circle-question"></i> Miten ruotsalainen IPTV eroaa Viaplaysta tai SVT Playsta?</h3><p>Viaplay ja SVT Play ovat yksittäisiä suoratoistopalveluita rajoitetulla sisällöllä. IPTV-palvelu yhdistää tuhansia kanavia ja suuren VOD-kirjaston samaan sovellukseen.</p></div>
+
+    <h2>Johtopäätös</h2>
+    <p>Ruotsalaisesta IPTV:stä on tullut luonnollinen valinta sadoille tuhansille kotitalouksille sekä Ruotsissa että ulkomailla asuvien ruotsalaisten keskuudessa perinteiseen televisioon verrattuna laajemman kanavavalikoiman, halvempien kustannusten ja täydellisen joustavuuden ansiosta. Valitsemalla lisensoidun palveluntarjoajan ja tarkistamalla laadun itse ilmaisella testillä saat pääsyn Ruotsin televisioon missä päin maailmaa tahansa.</p>
+    <p>Olitpa uusi IPTV:ssä tai sinulla on jo palvelu, mutta harkitset vaihtamista, perusperiaate on sama: aseta lisensointi ja vakaus etusijalle alhaisimman hinnan edelle, testaa aina ennen pitkäaikaista sitoutumista ja valitse tilauslomake ja laiteraja, jotka vastaavat kotitaloutesi päivittäistä television katselua.</p>
+    <p>Oletko valmis aloittamaan? Tutustu <a href="../hinnat.html">SveaStream-palvelun hintoihin ja paketteihin</a>, lue lisää oppaita <a href="../blogi.html">blogistamme</a> tai ota yhteyttä <a href="../yhteys.html">yhteyssivumme</a> kautta, jos sinulla on kysyttävää ennen päätöksen tekemistä.</p>
+
+    <div class="article-cta">
+      <h3>Aloita ruotsalainen IPTV jo tänään</h3>
+      <p>Ruotsalaiset ja pohjoismaiset kanavat, 4K-suoratoisto ja ruotsinkielinen tuki ympäri vuorokauden – missä päin maailmaa tahansa. Ei sitovaa ajanjaksoa.</p>
+      <div class="article-cta-actions">
+        <a href="../hinnat.html" class="btn btn-yellow"><i class="fa-solid fa-bolt"></i> Vertaa kaikkia paketteja</a>
+        <a href="../maksuton-kokeilu.html" class="btn btn-outline"><i class="fa-solid fa-gift"></i> Kokeile ilmaiseksi 24 tuntia</a>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<footer class="footer-v2">
+  <div class="container">
+    <div class="footer-v2-grid">
+      <div class="footer-col-v2 footer-col-brand">
+        <a href="../" class="nav-logo footer-logo">
+          <div class="logo-icon"><i class="fa-solid fa-play"></i></div>
+          <span class="logo-svea">Svea</span><span class="logo-stream">Stream</span>
+        </a>
+        <p>SveaStream on tarjonnut pohjoismaista ja kansainvälistä televisiota vuodesta 2019.</p>
+        <div class="footer-social">
+          <a href="#" class="footer-social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="footer-social-link" aria-label="Twitter/X"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" class="footer-social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="footer-social-link" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://wa.me/17867352904?text=Hei!%20Haluaisin%20kysy%C3%A4%20SveaStream-palvelusta." class="footer-social-link footer-social-wa" aria-label="WhatsApp" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col-v2">
+        <h4 class="footer-v2-heading">Pikalinkit</h4>
+        <ul class="footer-v2-list">
+          <li><a href="../"><i class="fa-solid fa-chevron-right"></i> Etusivu</a></li>
+          <li><a href="../kanavat.html"><i class="fa-solid fa-chevron-right"></i> Kanavat</a></li>
+          <li><a href="../hinnat.html"><i class="fa-solid fa-chevron-right"></i> Hinnat</a></li>
+          <li><a href="../blogi.html"><i class="fa-solid fa-chevron-right"></i> Blogi</a></li>
+          <li><a href="../yhteys.html"><i class="fa-solid fa-chevron-right"></i> Yhteys</a></li>
+        </ul>
+      </div>
+      <div class="footer-col-v2">
+        <h4 class="footer-v2-heading">Suosittuja artikkeleita</h4>
+        <ul class="footer-v2-list">
+          <li><a href="iptv-abonnemang-sverige.html"><i class="fa-solid fa-chevron-right"></i> IPTV-liittymä Ruotsissa</a></li>
+          <li><a href="premium-iptv-sverige.html"><i class="fa-solid fa-chevron-right"></i> Premium IPTV Ruotsi</a></li>
+          <li><a href="basta-iptv-sverige-2026.html"><i class="fa-solid fa-chevron-right"></i> Paras IPTV Ruotsi 2026</a></li>
+          <li><a href="billig-iptv-sverige.html"><i class="fa-solid fa-chevron-right"></i> Halpa IPTV Ruotsi</a></li>
+          <li><a href="kop-iptv-sverige-2026.html"><i class="fa-solid fa-chevron-right"></i> Osta IPTV Sweden 2026</a></li>
+          <li><a href="iptv-lagligt-sverige-2026.html"><i class="fa-solid fa-chevron-right"></i> Onko IPTV laillista Ruotsissa?</a></li>
+        </ul>
+      </div>
+      <div class="footer-col-v2">
+        <h4 class="footer-v2-heading">Ota yhteyttä</h4>
+        <ul class="footer-contact-list">
+          <li><i class="fa-brands fa-whatsapp"></i><a href="https://wa.me/17867352904?text=Hei!%20Haluaisin%20kysy%C3%A4%20SveaStream-palvelusta." target="_blank" rel="noopener">+1 786 735 2904</a></li>
+          <li><i class="fa-solid fa-envelope"></i><a href="mailto:support@sveastream.se">support@sveastream.se</a></li>
+          <li><i class="fa-solid fa-location-dot"></i><span>Tukholma, Ruotsi</span></li>
+          <li><i class="fa-solid fa-clock"></i><span>Asiakastuki ympäri vuorokauden</span></li>
+        </ul>
+        <a href="https://wa.me/17867352904?text=Hei!%20Haluaisin%20kysy%C3%A4%20SveaStream-palvelusta." class="btn footer-wa-btn" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Aloita keskustelu</a>
+      </div>
+    </div>
+    <div class="footer-v2-bottom">
+      <div>© 2026 SveaStream AB. Kaikki oikeudet pidätetään.</div>
+      <div class="footer-v2-flag"><span>🇸🇪</span> Valmistettu ylpeänä Ruotsissa</div>
+    </div>
+  </div>
+</footer>
+
+<button id="back-to-top" aria-label="Takaisin alkuun"><i class="fa-solid fa-arrow-up"></i></button>
+<a href="https://wa.me/17867352904?text=Hei!%20Haluaisin%20kysy%C3%A4%20SveaStream-palvelusta." class="float-wa" target="_blank" rel="noopener" aria-label="Chat WhatsAppissa">
+  <i class="fa-brands fa-whatsapp"></i>
+  <span class="float-wa-tooltip">Lähetä meille viesti</span>
+</a>
+
+<script src="../main.js?v=nordic-175" defer=""></script>
+<script src="../../js/cookies-fi.js" defer=""></script>
+
+
+</body></html>
