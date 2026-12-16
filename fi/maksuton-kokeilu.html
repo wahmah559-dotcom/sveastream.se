@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="fi"><head>
+<!-- Google tag (gtag.js) -->
+
+
+ <meta charset="UTF-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>Kokeile SveaStream-palvelua maksutta 24 tuntia | SveaStream</title> <meta name="description" content="Täytä lomake tai avaa WhatsApp suoraan. Tarkista viesti ja lähetä se, niin saat kokeilutunnukset keskustelussa."> <link rel="icon" type="image/svg+xml" href="../favicon.svg"> <link rel="preconnect" href="https://fonts.googleapis.com"> <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""> <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin=""> <link rel="preload" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'"> <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;display=swap"></noscript> <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'"> <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript> <style> :root {
+    --blue:        #005EB8;
+    --blue-dark:   #004a93;
+    --blue-light:  #1a7fd4;
+    --yellow:      #FFCD00;
+    --yellow-dark: #e6b800;
+    --bg:          #0d0d14;
+    --bg-card:     #13131f;
+    --bg-section:  #0f0f1c;
+    --border:      #1e1e30;
+    --text:        #e8e8f0;
+    --text-muted:  #7878a0;
+    --text-dim:    #b0b0c8;
+    --radius:      10px;
+    --radius-lg:   16px;
+    --shadow:      0 4px 24px rgba(0,0,0,0.4);
+    --transition:  0.25s ease;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-image:
+      radial-gradient(circle at 15% 10%, rgba(0,94,184,0.16), transparent 45%),
+      radial-gradient(circle at 85% 90%, rgba(255,205,0,0.08), transparent 45%);
+  }
+
+  a { color: inherit; text-decoration: none; }
+
+  /* ── Header ─────────────────────────────────────────────────────────── */
+  .topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 24px;
+    max-width: 1100px;
+    margin: 0 auto;
+    width: 100%;
+  }
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 1.25rem;
+  }
+  .logo-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, var(--blue), var(--blue-light));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    box-shadow: 0 4px 14px rgba(0,94,184,0.4);
+    flex-shrink: 0;
+  }
+  .logo-svea { color: var(--yellow); }
+  .back-link {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: color var(--transition);
+  }
+  .back-link:hover { color: var(--text); }
+
+  /* ── Main layout ────────────────────────────────────────────────────── */
+  main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 20px 60px;
+  }
+  .wrap { width: 100%; max-width: 520px; }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255,205,0,0.1);
+    border: 1px solid rgba(255,205,0,0.3);
+    color: var(--yellow);
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 100px;
+    margin-bottom: 18px;
+  }
+  h1 {
+    font-size: clamp(1.7rem, 4vw, 2.3rem);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 12px;
+  }
+  h1 span { color: var(--blue-light); }
+  .subtitle {
+    color: var(--text-dim);
+    font-size: 1rem;
+    margin-bottom: 30px;
+    line-height: 1.6;
+  }
+
+  .card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 32px;
+    box-shadow: var(--shadow);
+  }
+
+  /* ── Form ───────────────────────────────────────────────────────────── */
+  .form-group { margin-bottom: 18px; }
+  .form-group label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-dim);
+    margin-bottom: 8px;
+  }
+  .input-wrap { position: relative; }
+  .input-wrap i.field-icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-muted);
+    font-size: 0.9rem;
+  }
+  .form-group input {
+    width: 100%;
+    padding: 13px 16px 13px 42px;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 0.95rem;
+    transition: border-color var(--transition), box-shadow var(--transition);
+  }
+  .form-group input::placeholder { color: var(--text-muted); }
+  .form-group input:focus {
+    outline: none;
+    border-color: var(--blue-light);
+    box-shadow: 0 0 0 3px rgba(26,127,212,0.2);
+  }
+  .form-group.invalid input { border-color: #e5484d; }
+  .field-error {
+    display: none;
+    color: #ff8a8a;
+    font-size: 0.78rem;
+    margin-top: 6px;
+  }
+  .form-group.invalid .field-error { display: block; }
+
+  /* honeypot — hidden from real users, basic spam deterrent */
+  .hp-field { position: absolute; left: -9999px; top: -9999px; opacity: 0; height: 0; width: 0; }
+
+  .btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 20px;
+    border: none;
+    border-radius: var(--radius);
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform var(--transition), box-shadow var(--transition), opacity var(--transition);
+  }
+  .btn-whatsapp {
+    background: #25D366;
+    color: #06301b;
+    box-shadow: 0 4px 20px rgba(37,211,102,0.3);
+  }
+  .btn-whatsapp:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 6px 26px rgba(37,211,102,0.45); }
+  .btn-whatsapp:disabled { opacity: 0.7; cursor: not-allowed; transform: none; }
+
+  .form-note {
+    text-align: center;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-top: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+  }
+
+  /* ── Alert ──────────────────────────────────────────────────────────── */
+  .alert {
+    display: none;
+    align-items: flex-start;
+    gap: 10px;
+    background: rgba(229,72,77,0.1);
+    border: 1px solid rgba(229,72,77,0.35);
+    color: #ff9a9a;
+    padding: 13px 16px;
+    border-radius: var(--radius);
+    font-size: 0.88rem;
+    margin-bottom: 18px;
+    line-height: 1.5;
+  }
+  .alert.show { display: flex; }
+  .alert i { margin-top: 2px; }
+
+  /* ── Loading spinner ────────────────────────────────────────────────── */
+  .spinner {
+    width: 18px; height: 18px;
+    border: 2.5px solid rgba(6,48,27,0.35);
+    border-top-color: #06301b;
+    border-radius: 50%;
+    animation: spin 0.7s linear infinite;
+    flex-shrink: 0;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  /* ── Redirect view ──────────────────────────────────────────────────── */
+  #redirectView { display: none; text-align: center; }
+  .redirect-check {
+    width: 62px; height: 62px;
+    border-radius: 50%;
+    background: rgba(37,211,102,0.12);
+    border: 1px solid rgba(37,211,102,0.4);
+    color: #25D366;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    margin: 0 auto 18px;
+  }
+  #redirectView h2 { font-size: 1.3rem; font-weight: 800; margin-bottom: 8px; }
+  #redirectView p { color: var(--text-dim); font-size: 0.92rem; margin-bottom: 22px; line-height: 1.6; }
+
+  .manual-link {
+    display: block;
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-top: 16px;
+  }
+  .manual-link:hover { color: var(--text); }
+
+  footer {
+    text-align: center;
+    padding: 24px;
+    color: var(--text-muted);
+    font-size: 0.82rem;
+  }
+  footer a { color: var(--blue-light); }
+
+  @media (max-width: 480px) {
+    .card { padding: 24px 20px; }
+  } </style> 
+
+
+
+<noscript><style>#loading-screen{display:none!important}.fade-up,.fade-left,.fade-right,.scale-in{opacity:1!important;transform:none!important}</style></noscript>
+<style data-faq-styles="">
+#faq .container{ padding: 0 16px; }
+#faq.section{ padding: 96px 0; }
+#faq .text-center{ text-align: center; }
+#faq .badge{
+  display: inline-block;
+  background: rgba(0,94,184,0.18);
+  color: var(--blue-light);
+  border: 1px solid rgba(0,94,184,0.35);
+  border-radius: 100px;
+  padding: 4px 14px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+#faq .section-header{ margin-bottom: 56px; }
+#faq .section-header h2{
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+#faq .highlight{ color: var(--yellow); }
+#faq{line-height:1.6}
+.faq-section { background: var(--bg-card); }
+.faq-list { max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
+.faq-item {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: border-color var(--transition);
+}
+.faq-item.open { border-color: var(--blue); }
+.faq-question {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.95rem;
+  gap: 16px;
+}
+.faq-question i {
+  color: var(--text-muted);
+  transition: transform var(--transition), color var(--transition);
+  flex-shrink: 0;
+}
+.faq-item.open .faq-question i { transform: rotate(180deg); color: var(--blue-light); }
+.faq-answer {
+  display: none;
+  padding: 0 24px 20px;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  line-height: 1.75;
+}
+.faq-item.open .faq-answer { display: block; }
+</style>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Kokeile SveaStream-palvelua maksutta 24 tuntia","url":"https://sveastream.se/fi/maksuton-kokeilu.html","inLanguage":"fi-FI","publisher":{"@type":"Organization","name":"SveaStream","url":"https://sveastream.se/"}}</script><link rel="canonical" href="https://sveastream.se/fi/maksuton-kokeilu.html"><link rel="alternate" hreflang="sv-SE" href="https://sveastream.se/free-test.html"><link rel="alternate" hreflang="nb-NO" href="https://sveastream.se/no/gratis-test.html"><link rel="alternate" hreflang="fi-FI" href="https://sveastream.se/fi/maksuton-kokeilu.html"><link rel="alternate" hreflang="x-default" href="https://sveastream.se/free-test.html"><link rel="stylesheet" href="../css/language-switcher.css"><link rel="stylesheet" href="../css/nordic.css?v=nordic-175"><script defer="" src="../js/language-switcher.js"></script></head> <body data-cookie-page="evasteet.html"> <div class="topbar"> <a href="./" class="logo"> <div class="logo-icon"><i class="fa-solid fa-play"></i></div> <span><span class="logo-svea">Svea</span>Stream</span> </a> <details class="language-switcher"><summary class="language-switcher-toggle" aria-label="Valitse kieli: Suomi" aria-expanded="false" aria-controls="language-options"><span class="language-flag language-flag-fi" aria-hidden="true">🇫🇮</span> FI<span class="language-switcher-chevron" aria-hidden="true"></span></summary><nav class="language-switcher-menu" id="language-options" aria-label="Valitse kieli"><a href="../free-test.html" lang="sv" hreflang="sv-SE"><span class="language-flag language-flag-sv" aria-hidden="true">🇸🇪</span> Svenska</a><a href="../no/gratis-test.html" lang="nb" hreflang="nb-NO"><span class="language-flag language-flag-no" aria-hidden="true">🇳🇴</span> Norsk bokmål</a><a href="maksuton-kokeilu.html" lang="fi" hreflang="fi-FI" aria-current="page"><span class="language-flag language-flag-fi" aria-hidden="true">🇫🇮</span> Suomi</a></nav></details> <a href="./" class="back-link"><i class="fa-solid fa-arrow-left"></i> Takaisin</a> </div> <main> <div class="wrap"> <div class="hero-badge"><i class="fa-solid fa-bolt"></i> 100 % ilmainen · Korttia ei vaadita</div> <h1>Kokeile <span>SveaStream-palvelua</span> maksutta 24 tuntia</h1> <p class="subtitle">Täytä lomake tai avaa WhatsApp suoraan. Tarkista viesti ja lähetä se, niin saat kokeilutunnukset keskustelussa.</p> <div class="card"> <div id="formView"> <div class="alert" id="formAlert"><i class="fa-solid fa-circle-exclamation"></i><span id="formAlertText"></span></div> <a href="https://wa.me/17867352904?text=Hei!%20Haluaisin%20kokeilla%20SveaStream-palvelua%20maksutta%2024%20tuntia.%20Laitteeni%20on%3A%20%E2%80%A6" target="_blank" rel="noopener" class="btn btn-whatsapp trial-direct" style="display: flex; justify-content: center; text-decoration: none; margin: 12px 0px 18px; text-align: center; white-space: normal;">Avaa WhatsApp suoraan</a><form id="testForm" novalidate=""> <div class="form-group" id="group-name"> <label for="name">Nimi</label> <div class="input-wrap"> <i class="fa-solid fa-user field-icon"></i> <input type="text" id="name" name="name" placeholder="Etu- ja sukunimi" autocomplete="name" required=""> </div> <div class="field-error">Kirjoita nimesi.</div> </div> <div class="form-group" id="group-email"> <label for="email">Sähköposti</label> <div class="input-wrap"> <i class="fa-solid fa-envelope field-icon"></i> <input type="email" id="email" name="email" placeholder="namn@exempel.se" autocomplete="email" required=""> </div> <div class="field-error">Anna kelvollinen sähköpostiosoite.</div> </div> <div class="hp-field" aria-hidden="true"> <label for="website">Jätä tämä kenttä tyhjäksi</label> <input type="text" id="website" name="website" tabindex="-1" autocomplete="off"> </div> <button type="submit" class="btn btn-whatsapp" id="submitBtn"> <span id="submitBtnText"><i class="fa-brands fa-whatsapp"></i> Pyydä kokeilutunnukset WhatsAppissa</span> </button> <div class="form-note"><i class="fa-solid fa-lock"></i> Tietosi lähetetään meille vain WhatsAppin kautta – ei mitään muuta.</div> </form> </div> <div id="redirectView"> <div class="redirect-check"><i class="fa-brands fa-whatsapp"></i></div> <h2>Avataan WhatsApp…</h2> <p>Sinut lähetetään nyt WhatsAppiin, kun viestisi on valmis. Paina vain lähetä chatissa, niin me hoidamme loput.</p> <a href="https://wa.me/17867352904?text=Hei!%20Haluaisin%20kokeilla%20SveaStream-palvelua%20maksutta%2024%20tuntia.%20Laitteeni%20on%3A%20%E2%80%A6" id="manualWaLink" class="manual-link">Eikö WhatsApp avaudu? Avaa se tästä.</a> </div> </div> </div> </main> <section class="section faq-section" id="faq"> <div class="container"> <div class="section-header text-center"> <div class="badge">Kysymyksiä ja vastauksia</div> <h2>Usein <span class="highlight">kysyttyä</span></h2> </div> <div class="faq-list"> <div class="faq-item"> <div class="faq-question"> Mitä eroa on SveaStream.se:n ja SveaStream.comin välillä? <i class="fa-solid fa-chevron-down"></i> </div> <div class="faq-answer"> SveaStream.se on itsenäinen ruotsalainen palvelu, jolla ei ole yhteyttä SveaStream.com-sivustoon tai mihinkään muuhun samannimiseen verkkosivustoon. Olemme vastuussa vain tämän verkkosivuston ja WhatsAppimme kautta tilatuista palveluista. </div> </div> <div class="faq-item"> <div class="faq-question"> Miten maksuton kokeilu toimii? <i class="fa-solid fa-chevron-down"></i> </div> <div class="faq-answer"> Kokeile palvelua maksutta 24 tuntia ilman maksukorttia. Lähetä pyyntö WhatsAppissa. Kokeilun jälkeen päätät itse, haluatko jatkaa tilaajana. </div> </div> <div class="faq-item"> <div class="faq-question"> Millä laitteilla voin käyttää SveaStream-palvelua? <i class="fa-solid fa-chevron-down"></i> </div> <div class="faq-answer"> SveaStream toimii älytelevisioissa (Samsung, LG, Sony), Android- ja iOS-puhelimissa/tableteissa, Windows- ja Mac-tietokoneissa, Amazon Fire Stickissä, Apple TV:ssä, Android TV -laatikoissa, MAG-laatikoissa ja kaikissa laitteissa, jotka tukevat IPTV:tä tai M3U-muotoa. </div> </div> </div> </div> </section> <script data-faq-accordion="">document.querySelectorAll('.faq-question').forEach(q => {
+  q.addEventListener('click', () => {
+    const item = q.closest('.faq-item');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  });
+});</script> <footer> © <span id="year"></span> SveaStream. Tarvitsetko apua? <a href="https://wa.me/17867352904?text=Hei!%20Haluaisin%20kokeilla%20SveaStream-palvelua%20maksutta%2024%20tuntia.%20Laitteeni%20on%3A%20%E2%80%A6" target="_blank" rel="noopener">Ota yhteyttä WhatsAppissa</a> </footer> <script> document.getElementById('year').textContent = new Date().getFullYear();
+
+  // SveaStream support WhatsApp number (from contact.html), digits only, no "+".
+  const SUPPORT_WA_NUMBER = '17867352904';
+
+  const form          = document.getElementById('testForm');
+  const formView       = document.getElementById('formView');
+  const redirectView   = document.getElementById('redirectView');
+  const formAlert      = document.getElementById('formAlert');
+  const formAlertText  = document.getElementById('formAlertText');
+  const submitBtn      = document.getElementById('submitBtn');
+  const submitBtnText  = document.getElementById('submitBtnText');
+  const manualWaLink   = document.getElementById('manualWaLink');
+
+  function showAlert(message) {
+    formAlertText.textContent = message;
+    formAlert.classList.add('show');
+  }
+  function hideAlert() {
+    formAlert.classList.remove('show');
+  }
+  function setFieldInvalid(groupId, isInvalid) {
+    document.getElementById(groupId).classList.toggle('invalid', isInvalid);
+  }
+
+  function validateForm(data) {
+    let valid = true;
+
+    setFieldInvalid('group-name', false);
+    setFieldInvalid('group-email', false);
+
+    if (!data.name || data.name.trim().length < 2) {
+      setFieldInvalid('group-name', true);
+      valid = false;
+    }
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailPattern.test(data.email)) {
+      setFieldInvalid('group-email', true);
+      valid = false;
+    }
+    return valid;
+  }
+
+  function buildWhatsAppUrl(name, email) {
+    const message = "Hei! Haluaisin kokeilla SveaStream-palvelua maksutta 24 tuntia. Laitteeni on: …\nNimi: " + name + "\nSähköposti: " + email;
+    return `https://wa.me/${SUPPORT_WA_NUMBER}?text=${encodeURIComponent(message)}`;
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    hideAlert();
+
+    const formData = new FormData(form);
+    const data = {
+      name: (formData.get('name') || '').toString().trim(),
+      email: (formData.get('email') || '').toString().trim(),
+      website: (formData.get('website') || '').toString().trim(), // honeypot
+    };
+
+    // Honeypot tripped — silently drop, pretend nothing happened.
+    if (data.website !== '') {
+      return;
+    }
+
+    if (!validateForm(data)) {
+      showAlert('Tarkista merkityt kentät ja yritä uudelleen.');
+      return;
+    }
+
+    submitBtn.disabled = true;
+    submitBtnText.innerHTML = '<span class="spinner"></span> Avataan WhatsApp…';
+
+    const waUrl = buildWhatsAppUrl(data.name, data.email);
+    manualWaLink.href = waUrl;
+
+    formView.style.display = 'none';
+    redirectView.style.display = 'block';
+
+    // Small delay so the "Avataan WhatsApp…" state is visible before the
+    // browser navigates away — then redirect straight to WhatsApp.
+    setTimeout(function () {
+      window.location.href = waUrl;
+    }, 500);
+  }); </script>  </body></html>
