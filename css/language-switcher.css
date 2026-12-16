@@ -33,3 +33,5 @@
 @media (max-width: 480px) {
   .topbar:has(.language-switcher) { flex-wrap: wrap; gap: 8px; }
 }
+
+.language-flag-fi { background: linear-gradient(90deg,transparent 27.78%,#003580 27.78% 44.44%,transparent 44.44%),linear-gradient(white 36.36%,#003580 36.36% 63.64%,white 63.64%); }
